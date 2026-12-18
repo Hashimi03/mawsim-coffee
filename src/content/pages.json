@@ -1,0 +1,344 @@
+{
+  "_help": "Page copy for Home, Story and Visit. Keep the en/ar pairs together. See CONTENT.md.",
+  "home": {
+    "kicker": {
+      "en": "Roastery & café · Alserkal Avenue, Dubai",
+      "ar": "محمصة ومقهى · السركال أفنيو، دبي"
+    },
+    "heroTitle": {
+      "en": [
+        "Coffee,",
+        "in season."
+      ],
+      "ar": [
+        "قهوة،",
+        "في موسمها."
+      ]
+    },
+    "heroLead": {
+      "en": "We roast twice a week in Al Quoz and pour it in the room next door.",
+      "ar": "نحمّص مرتين في الأسبوع في القوز، ونقدّمها في الغرفة المجاورة."
+    },
+    "intro": {
+      "en": "Coffee is a fruit. It ripens once a year, in a different month in every country, and it tastes best in the months after it is picked. So our menu moves with the harvest. When a coffee runs out, we don't replace it with a copy. We wait for the next one.",
+      "ar": "القهوة ثمرة. تنضج مرة في السنة، في شهر مختلف في كل بلد، ويكون طعمها في أفضل حالاته في الأشهر التي تلي قطافها. لذلك تتغيّر قائمتنا مع الحصاد. حين تنفد قهوة، لا نستبدلها بنسخة منها. ننتظر التي تليها."
+    },
+    "roastKicker": {
+      "en": "Roast no. 1,284 · Guji Hambela",
+      "ar": "التحميصة رقم ١٬٢٨٤ · غوجي هامبيلا"
+    },
+    "roastTitle": {
+      "en": "Ten minutes, forty seconds.",
+      "ar": "عشر دقائق وأربعون ثانية."
+    },
+    "roastStages": [
+      {
+        "t": "00:00",
+        "temp": 24,
+        "title": {
+          "en": "Green",
+          "ar": "خضراء"
+        },
+        "body": {
+          "en": "Twelve kilos of green coffee go into a drum that is already at 205°C. They smell of grass and hay.",
+          "ar": "اثنا عشر كيلوغرامًا من القهوة الخضراء تدخل أسطوانة حرارتها ٢٠٥ درجات. رائحتها عشب وتبن."
+        }
+      },
+      {
+        "t": "04:30",
+        "temp": 160,
+        "title": {
+          "en": "Drying",
+          "ar": "التجفيف"
+        },
+        "body": {
+          "en": "Water leaves the bean and it turns the colour of straw. The room starts to smell like bread.",
+          "ar": "يخرج الماء من الحبة فيصبح لونها كالقش. تبدأ الغرفة برائحة الخبز."
+        }
+      },
+      {
+        "t": "07:45",
+        "temp": 188,
+        "title": {
+          "en": "Browning",
+          "ar": "التحمير"
+        },
+        "body": {
+          "en": "Sugars and amino acids react. Most of the sweetness you will taste is decided in these three minutes.",
+          "ar": "تتفاعل السكريات والأحماض الأمينية. معظم الحلاوة التي ستتذوّقها تتحدد في هذه الدقائق الثلاث."
+        }
+      },
+      {
+        "t": "09:10",
+        "temp": 199,
+        "title": {
+          "en": "First crack",
+          "ar": "الفرقعة الأولى"
+        },
+        "body": {
+          "en": "The beans pop like popcorn and grow by half. From here every second changes the cup.",
+          "ar": "تفرقع الحبات مثل الفشار ويزيد حجمها النصف. من هنا تغيّر كل ثانية طعم الكوب."
+        }
+      },
+      {
+        "t": "10:40",
+        "temp": 207,
+        "title": {
+          "en": "Drop",
+          "ar": "الإسقاط"
+        },
+        "body": {
+          "en": "We let them out into the cooling tray, light enough to keep the jasmine. Rested four days, then on the bar.",
+          "ar": "نسقطها في صينية التبريد، بتحميص خفيف يحفظ رائحة الياسمين. ترتاح أربعة أيام، ثم إلى البار."
+        }
+      }
+    ],
+    "coffeesTitle": {
+      "en": "On the shelf now",
+      "ar": "على الرف الآن"
+    },
+    "coffeesLead": {
+      "en": "Seven coffees this season, from five countries. Every one is roasted here in Al Quoz.",
+      "ar": "سبعة أنواع في هذا الموسم من خمس دول، وكلها تُحمَّص هنا في القوز."
+    },
+    "philosophyKicker": {
+      "en": "What we believe",
+      "ar": "ما نؤمن به"
+    },
+    "philosophyTitle": {
+      "en": "Fresh is a date, not a word.",
+      "ar": "الطزاجة تاريخ، لا كلمة."
+    },
+    "philosophyBody": {
+      "en": "Every coffee we buy has a season at origin and a season in the cup. The ring shows when each one arrives in Dubai. Nothing stays on the menu out of habit.",
+      "ar": "لكل قهوة نشتريها موسم في بلدها وموسم في الكوب. توضّح الدائرة متى تصل كل واحدة إلى دبي. لا شيء يبقى على القائمة بحكم العادة."
+    },
+    "cafeKicker": {
+      "en": "The café",
+      "ar": "المقهى"
+    },
+    "cafeTitle": {
+      "en": "A warehouse with good light.",
+      "ar": "مستودع بضوء جميل."
+    },
+    "cafeBody": {
+      "en": "Thirty seats, one long bar, and the roaster behind a glass wall so you can watch it work. Mornings are quiet. Saturday afternoons are not.",
+      "ar": "ثلاثون مقعدًا، بار طويل واحد، والمحمصة خلف جدار زجاجي لترى العمل. الصباح هادئ. عصر السبت ليس كذلك."
+    },
+    "goodsTitle": {
+      "en": "For the shelf at home",
+      "ar": "لرفّ البيت"
+    },
+    "instaTitle": {
+      "en": "From the bar",
+      "ar": "من البار"
+    },
+    "visitTitle": {
+      "en": "Come by.",
+      "ar": "مرّ علينا."
+    }
+  },
+  "story": {
+    "title": {
+      "en": "Our story",
+      "ar": "قصتنا"
+    },
+    "lead": {
+      "en": "Mawsim started in 2021 as a 5-kilo roaster in a shared kitchen in Al Quoz. We now roast around 400 kilos a week, four streets away.",
+      "ar": "بدأت موسم عام ٢٠٢١ بمحمصة سعتها خمسة كيلوغرامات في مطبخ مشترك في القوز. اليوم نحمّص حوالي ٤٠٠ كيلوغرام أسبوعيًا، على بعد أربعة شوارع."
+    },
+    "chapters": [
+      {
+        "id": "background",
+        "n": "01",
+        "image": "roaster",
+        "title": {
+          "en": "Two people and a small drum",
+          "ar": "شخصان وأسطوانة صغيرة"
+        },
+        "body": {
+          "en": [
+            "Hessa Al Suwaidi grew up on her grandmother's qahwa in Fujairah: light roast, cardamom, saffron, poured into a finjan until you shook the cup. Karim Haddad spent eight years as a barista in Melbourne and Copenhagen before moving to Dubai.",
+            "They met at a cupping in 2020 and agreed on one thing: the light, fruity roasts they loved were closer to Gulf qahwa than to the dark coffee most cafés in the city were serving. Mawsim is the café they wanted to sit in."
+          ],
+          "ar": [
+            "نشأت حصة السويدي على قهوة جدتها في الفجيرة: تحميص خفيف وهيل وزعفران، تُصبّ في الفنجان حتى تهزّه. أمضى كريم حداد ثماني سنوات باريستا في ملبورن وكوبنهاغن قبل أن ينتقل إلى دبي.",
+            "التقيا في جلسة تذوّق عام ٢٠٢٠ واتفقا على أمر واحد: التحميص الخفيف بنكهة الفاكهة الذي يحبانه أقرب إلى القهوة الخليجية منه إلى القهوة الداكنة التي تقدّمها معظم مقاهي المدينة. موسم هو المقهى الذي أرادا الجلوس فيه."
+          ]
+        }
+      },
+      {
+        "id": "sourcing",
+        "n": "02",
+        "image": "beans",
+        "title": {
+          "en": "How we buy",
+          "ar": "كيف نشتري"
+        },
+        "body": {
+          "en": [
+            "We buy from eleven farms and washing stations, most of them for the third year running. We taste samples in Dubai, then visit when we can. Price is agreed before harvest, not after.",
+            "We publish what we pay. Last season our average was USD 7.40 per pound at the farm gate, against a commodity price that spent most of the year under USD 4."
+          ],
+          "ar": [
+            "نشتري من إحدى عشرة مزرعة ومحطة غسيل، معظمها للعام الثالث على التوالي. نتذوّق العيّنات في دبي ثم نزور المزارع متى استطعنا. نتفق على السعر قبل الحصاد، لا بعده.",
+            "ننشر ما ندفعه. في الموسم الماضي كان متوسطنا ٧٫٤٠ دولار للرطل عند المزرعة، في حين بقي سعر البورصة أقل من ٤ دولارات معظم العام."
+          ]
+        }
+      },
+      {
+        "id": "roasting",
+        "n": "03",
+        "image": "beans-bowl",
+        "title": {
+          "en": "How we roast",
+          "ar": "كيف نحمّص"
+        },
+        "body": {
+          "en": [
+            "Light enough to taste where a coffee is from, developed enough that it is sweet. Every batch is logged, and we cup each roast the next morning before it is bagged.",
+            "Roast days are Tuesday and Friday. The date is stamped on every bag, and we don't sell a bag older than five weeks."
+          ],
+          "ar": [
+            "تحميص خفيف بما يكفي لتتذوّق من أين جاءت القهوة، ومكتمل بما يكفي لتكون حلوة. نسجّل كل دفعة ونتذوّق كل تحميصة في الصباح التالي قبل تعبئتها.",
+            "أيام التحميص الثلاثاء والجمعة. التاريخ مطبوع على كل كيس، ولا نبيع كيسًا مضى عليه أكثر من خمسة أسابيع."
+          ]
+        }
+      },
+      {
+        "id": "preparation",
+        "n": "04",
+        "image": "pourover-bar",
+        "title": {
+          "en": "How we brew",
+          "ar": "كيف نحضّر"
+        },
+        "body": {
+          "en": [
+            "Dubai's tap water is desalinated, which strips out the minerals coffee needs. We filter it and add a measured mineral blend back in, the same recipe for every drink.",
+            "Espresso is weighed on every shot. Filter is brewed by hand. Milk comes from a farm in Al Ain and is delivered three times a week."
+          ],
+          "ar": [
+            "مياه دبي محلّاة، وهذا يزيل المعادن التي تحتاجها القهوة. نفلترها ثم نضيف إليها مزيجًا محسوبًا من المعادن، بالوصفة نفسها لكل مشروب.",
+            "نزن كل جرعة إسبريسو. نحضّر القهوة المقطّرة يدويًا. الحليب من مزرعة في العين ويصلنا ثلاث مرات في الأسبوع."
+          ]
+        }
+      }
+    ],
+    "valuesTitle": {
+      "en": "What we hold ourselves to",
+      "ar": "ما نلزم أنفسنا به"
+    },
+    "values": [
+      {
+        "title": {
+          "en": "The roast date is on the bag.",
+          "ar": "تاريخ التحميص على الكيس."
+        },
+        "body": {
+          "en": "Not a best-before two years away.",
+          "ar": "لا تاريخ انتهاء بعد عامين."
+        }
+      },
+      {
+        "title": {
+          "en": "We publish what we pay.",
+          "ar": "ننشر ما ندفعه."
+        },
+        "body": {
+          "en": "Per farm, per season, in the table below.",
+          "ar": "لكل مزرعة ولكل موسم، في الجدول أدناه."
+        }
+      },
+      {
+        "title": {
+          "en": "No syrups from a bottle.",
+          "ar": "لا شراب منكّه من زجاجة."
+        },
+        "body": {
+          "en": "Date molasses, saffron and honey are made or bought by us, from people we know.",
+          "ar": "دبس التمر والزعفران والعسل نصنعها أو نشتريها بأنفسنا، من أشخاص نعرفهم."
+        }
+      },
+      {
+        "title": {
+          "en": "Grounds go to a farm.",
+          "ar": "التفل يذهب إلى مزرعة."
+        },
+        "body": {
+          "en": "About 90 kilos a week, collected for compost by a farm in Al Awir.",
+          "ar": "حوالي ٩٠ كيلوغرامًا أسبوعيًا، تجمعها مزرعة في العوير للسماد."
+        }
+      }
+    ],
+    "pricesTitle": {
+      "en": "What we paid, last season",
+      "ar": "ما دفعناه في الموسم الماضي"
+    },
+    "prices": [
+      {
+        "farm": "Buku washing station",
+        "country": {
+          "en": "Ethiopia",
+          "ar": "إثيوبيا"
+        },
+        "usd": 6.1,
+        "years": 3
+      },
+      {
+        "farm": "Manakhah terraces",
+        "country": {
+          "en": "Yemen",
+          "ar": "اليمن"
+        },
+        "usd": 11.8,
+        "years": 2
+      },
+      {
+        "farm": "Finca El Paraíso",
+        "country": {
+          "en": "Colombia",
+          "ar": "كولومبيا"
+        },
+        "usd": 14.5,
+        "years": 1
+      },
+      {
+        "farm": "Gichathaini factory",
+        "country": {
+          "en": "Kenya",
+          "ar": "كينيا"
+        },
+        "usd": 7.25,
+        "years": 3
+      },
+      {
+        "farm": "Sítio Canaã",
+        "country": {
+          "en": "Brazil",
+          "ar": "البرازيل"
+        },
+        "usd": 4.6,
+        "years": 4
+      }
+    ],
+    "pricesNote": {
+      "en": "Farm-gate price per pound of green coffee, in US dollars. Commodity 'C' price averaged USD 3.80 over the same period.",
+      "ar": "سعر الرطل من القهوة الخضراء عند المزرعة بالدولار الأمريكي. بلغ متوسط سعر البورصة ٣٫٨٠ دولار في الفترة نفسها."
+    }
+  },
+  "visit": {
+    "title": {
+      "en": "Visit us",
+      "ar": "زورونا"
+    },
+    "lead": {
+      "en": "We are at the back of Alserkal Avenue, past the galleries, on the corner of Street 8. Look for the green door.",
+      "ar": "نحن في آخر السركال أفنيو، بعد المعارض، على زاوية الشارع ٨. ابحث عن الباب الأخضر."
+    },
+    "gettingHere": {
+      "en": "Fifteen minutes by taxi from DIFC or Downtown. Free parking inside the Avenue. Bike racks by the entrance.",
+      "ar": "خمس عشرة دقيقة بالتاكسي من مركز دبي المالي العالمي أو وسط المدينة. مواقف مجانية داخل الأفنيو. حوامل دراجات عند المدخل."
+    }
+  }
+}

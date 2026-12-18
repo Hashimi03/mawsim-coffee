@@ -1,0 +1,695 @@
+{
+  "_help": "Shop catalogue. Prices in AED. 'image' is a file name in public/img (without size suffix) or, for coffee, the bag is drawn in 3D from 'bag'. See CONTENT.md.",
+  "categories": [
+    {
+      "id": "coffee",
+      "title": {
+        "en": "Coffee",
+        "ar": "القهوة"
+      },
+      "blurb": {
+        "en": "Roasted on Tuesdays and Fridays in Al Quoz. Every bag carries its roast date.",
+        "ar": "نحمّصها يومي الثلاثاء والجمعة في القوز. على كل كيس تاريخ تحميصه."
+      }
+    },
+    {
+      "id": "equipment",
+      "title": {
+        "en": "Brewing",
+        "ar": "أدوات التحضير"
+      },
+      "blurb": {
+        "en": "The kit we use at the bar. Nothing here we haven't brewed with for a year.",
+        "ar": "الأدوات التي نستخدمها على البار. لا شيء هنا إلا وجرّبناه لعام كامل."
+      }
+    },
+    {
+      "id": "goods",
+      "title": {
+        "en": "Goods",
+        "ar": "المقتنيات"
+      },
+      "blurb": {
+        "en": "Cups and glassware from the café, and a few things to give away.",
+        "ar": "أكواب وأوانٍ زجاجية من المقهى، وأشياء تصلح هدية."
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "ethiopia-guji-hambela",
+      "category": "coffee",
+      "featured": true,
+      "name": {
+        "en": "Guji Hambela",
+        "ar": "غوجي هامبيلا"
+      },
+      "origin": {
+        "en": "Ethiopia",
+        "ar": "إثيوبيا"
+      },
+      "notes": {
+        "en": [
+          "Jasmine",
+          "Bergamot",
+          "White peach"
+        ],
+        "ar": [
+          "ياسمين",
+          "برغموت",
+          "خوخ أبيض"
+        ]
+      },
+      "process": {
+        "en": "Washed",
+        "ar": "مغسولة"
+      },
+      "altitude": "2,100 m",
+      "variety": "74110, 74112",
+      "roast": "filter",
+      "producer": {
+        "en": "Hambela Wamena smallholders, via the Buku washing station",
+        "ar": "صغار المزارعين في هامبيلا وامينا، عبر محطة بوكو للغسيل"
+      },
+      "desc": {
+        "en": "The coffee that opened Mawsim. Light and floral when hot, more peach as it cools. We roast it short so the jasmine stays.",
+        "ar": "القهوة التي افتتحنا بها موسم. خفيفة وزهرية وهي ساخنة، ويظهر الخوخ حين تبرد. نحمّصها لوقت قصير ليبقى الياسمين."
+      },
+      "brew": {
+        "en": "V60, 15g to 250g water at 94°C, about 3:00.",
+        "ar": "V60، ١٥ غرامًا إلى ٢٥٠ غرامًا من الماء بحرارة ٩٤ درجة، حوالي ٣ دقائق."
+      },
+      "sizes": [
+        {
+          "label": "250 g",
+          "price": 72
+        },
+        {
+          "label": "1 kg",
+          "price": 245
+        }
+      ],
+      "bag": {
+        "paper": "#E9DCC8",
+        "ink": "#2B1D14",
+        "accent": "#8C7AA6"
+      }
+    },
+    {
+      "slug": "yemen-haraz",
+      "category": "coffee",
+      "featured": true,
+      "name": {
+        "en": "Haraz Mountains",
+        "ar": "جبال حراز"
+      },
+      "origin": {
+        "en": "Yemen",
+        "ar": "اليمن"
+      },
+      "notes": {
+        "en": [
+          "Dried apricot",
+          "Cardamom",
+          "Raisin"
+        ],
+        "ar": [
+          "مشمش مجفف",
+          "هيل",
+          "زبيب"
+        ]
+      },
+      "process": {
+        "en": "Natural",
+        "ar": "مجففة طبيعيًا"
+      },
+      "altitude": "2,300 m",
+      "variety": "Udaini, Jaadi",
+      "roast": "omni",
+      "producer": {
+        "en": "Terraced farms around Manakhah, dried on rooftops",
+        "ar": "مزارع المدرجات حول مناخة، مجففة على أسطح البيوت"
+      },
+      "desc": {
+        "en": "The word mocha comes from the Yemeni port that shipped most of the world's coffee in the 1600s. This lot is dense, spiced and sweet, and it makes a very good cortado.",
+        "ar": "كلمة موكا مأخوذة من ميناء المخا اليمني الذي صدّر معظم قهوة العالم في القرن السابع عشر. هذه الدفعة كثيفة وحلوة وفيها بهار، وتصنع كورتادو ممتازًا."
+      },
+      "brew": {
+        "en": "Espresso 18g in, 40g out, 30s. Or a French press for four minutes.",
+        "ar": "إسبريسو ١٨ غرامًا إلى ٤٠ غرامًا في ٣٠ ثانية، أو فرنش برس لأربع دقائق."
+      },
+      "sizes": [
+        {
+          "label": "250 g",
+          "price": 138
+        }
+      ],
+      "bag": {
+        "paper": "#D9C2A3",
+        "ink": "#2B1D14",
+        "accent": "#A4532D"
+      }
+    },
+    {
+      "slug": "colombia-el-paraiso",
+      "category": "coffee",
+      "featured": true,
+      "name": {
+        "en": "El Paraíso Lychee",
+        "ar": "إل بارايسو ليتشي"
+      },
+      "origin": {
+        "en": "Colombia",
+        "ar": "كولومبيا"
+      },
+      "notes": {
+        "en": [
+          "Lychee",
+          "Rose",
+          "Strawberry"
+        ],
+        "ar": [
+          "ليتشي",
+          "ورد",
+          "فراولة"
+        ]
+      },
+      "process": {
+        "en": "Double anaerobic, thermal shock",
+        "ar": "تخمير لاهوائي مزدوج وصدمة حرارية"
+      },
+      "altitude": "1,960 m",
+      "variety": "Castillo",
+      "roast": "filter",
+      "producer": {
+        "en": "Finca El Paraíso, Diego Bermúdez, Cauca",
+        "ar": "مزرعة إل بارايسو، دييغو بيرموديز، كاوكا"
+      },
+      "desc": {
+        "en": "Not for everyone, and that is the point. Loud fruit, almost like a sweet, from one of the most talked-about processing methods in coffee today.",
+        "ar": "ليست للجميع، وهذا هو المقصود. فاكهة قوية تشبه الحلوى، من واحدة من أكثر طرق المعالجة إثارة للحديث في عالم القهوة اليوم."
+      },
+      "brew": {
+        "en": "Kalita or V60, slightly coarser than usual, 92°C.",
+        "ar": "كاليتا أو V60، بطحنة أخشن قليلًا من المعتاد، بحرارة ٩٢ درجة."
+      },
+      "sizes": [
+        {
+          "label": "250 g",
+          "price": 98
+        }
+      ],
+      "bag": {
+        "paper": "#EAD2CB",
+        "ink": "#2B1D14",
+        "accent": "#B5485A"
+      }
+    },
+    {
+      "slug": "kenya-gichathaini",
+      "category": "coffee",
+      "name": {
+        "en": "Gichathaini AA",
+        "ar": "غيتشاثايني AA"
+      },
+      "origin": {
+        "en": "Kenya",
+        "ar": "كينيا"
+      },
+      "notes": {
+        "en": [
+          "Blackcurrant",
+          "Grapefruit",
+          "Molasses"
+        ],
+        "ar": [
+          "كشمش أسود",
+          "جريب فروت",
+          "دبس"
+        ]
+      },
+      "process": {
+        "en": "Washed",
+        "ar": "مغسولة"
+      },
+      "altitude": "1,800 m",
+      "variety": "SL28, SL34",
+      "roast": "filter",
+      "producer": {
+        "en": "Gichathaini factory, Nyeri",
+        "ar": "مصنع غيتشاثايني، نييري"
+      },
+      "desc": {
+        "en": "Big, juicy and a little savoury. If you think you don't like acidity in coffee, try this one with a croissant.",
+        "ar": "كبيرة وعصيرية وفيها لمسة مالحة. إن كنت تظن أنك لا تحب الحموضة في القهوة، جرّبها مع كرواسون."
+      },
+      "brew": {
+        "en": "V60, 15g to 240g at 96°C.",
+        "ar": "V60، ١٥ غرامًا إلى ٢٤٠ غرامًا بحرارة ٩٦ درجة."
+      },
+      "sizes": [
+        {
+          "label": "250 g",
+          "price": 84
+        },
+        {
+          "label": "1 kg",
+          "price": 290
+        }
+      ],
+      "bag": {
+        "paper": "#DCE0CF",
+        "ink": "#2B1D14",
+        "accent": "#4F6B3A"
+      }
+    },
+    {
+      "slug": "house-espresso",
+      "category": "coffee",
+      "featured": true,
+      "name": {
+        "en": "House Espresso",
+        "ar": "إسبريسو البيت"
+      },
+      "origin": {
+        "en": "Brazil & Ethiopia",
+        "ar": "البرازيل وإثيوبيا"
+      },
+      "notes": {
+        "en": [
+          "Milk chocolate",
+          "Hazelnut",
+          "Red apple"
+        ],
+        "ar": [
+          "شوكولاتة بالحليب",
+          "بندق",
+          "تفاح أحمر"
+        ]
+      },
+      "process": {
+        "en": "Natural & washed",
+        "ar": "طبيعية ومغسولة"
+      },
+      "altitude": "1,100–2,000 m",
+      "variety": "Yellow Catuaí, heirloom",
+      "roast": "espresso",
+      "producer": {
+        "en": "Sítio Canaã (Minas Gerais) with Guji smallholders",
+        "ar": "سيتيو كنعان (ميناس جيرايس) مع صغار مزارعي غوجي"
+      },
+      "desc": {
+        "en": "What we pour all day at the bar. Seventy percent Brazil for body and sweetness, thirty percent Ethiopia to lift it. Works with milk and without.",
+        "ar": "ما نقدّمه طوال اليوم على البار. سبعون بالمئة من البرازيل للقوام والحلاوة، وثلاثون من إثيوبيا لتمنحها خفة. مناسبة مع الحليب وبدونه."
+      },
+      "brew": {
+        "en": "18g in, 38g out, 27–30s at 93°C.",
+        "ar": "١٨ غرامًا إلى ٣٨ غرامًا في ٢٧ إلى ٣٠ ثانية بحرارة ٩٣ درجة."
+      },
+      "sizes": [
+        {
+          "label": "250 g",
+          "price": 62
+        },
+        {
+          "label": "1 kg",
+          "price": 210
+        }
+      ],
+      "bag": {
+        "paper": "#2B1D14",
+        "ink": "#F4EFE6",
+        "accent": "#C9A66B"
+      }
+    },
+    {
+      "slug": "panama-geisha",
+      "category": "coffee",
+      "name": {
+        "en": "Boquete Geisha",
+        "ar": "جيشا بوكيتي"
+      },
+      "origin": {
+        "en": "Panama",
+        "ar": "بنما"
+      },
+      "notes": {
+        "en": [
+          "Bergamot",
+          "Honeysuckle",
+          "Mandarin"
+        ],
+        "ar": [
+          "برغموت",
+          "زهر العسل",
+          "يوسفي"
+        ]
+      },
+      "process": {
+        "en": "Washed",
+        "ar": "مغسولة"
+      },
+      "altitude": "1,750 m",
+      "variety": "Geisha",
+      "roast": "filter",
+      "producer": {
+        "en": "A small family farm in Jaramillo, Boquete",
+        "ar": "مزرعة عائلية صغيرة في خاراميو، بوكيتي"
+      },
+      "desc": {
+        "en": "Our reserve coffee this season, sold in 100g tins. Brew it gently and drink it slowly.",
+        "ar": "قهوة المحمية لهذا الموسم، تُباع في علب ١٠٠ غرام. حضّرها بهدوء واشربها على مهل."
+      },
+      "brew": {
+        "en": "V60, 12g to 200g at 93°C, slow pours.",
+        "ar": "V60، ١٢ غرامًا إلى ٢٠٠ غرام بحرارة ٩٣ درجة، بصبّ بطيء."
+      },
+      "sizes": [
+        {
+          "label": "100 g",
+          "price": 195
+        }
+      ],
+      "bag": {
+        "paper": "#F1ECE2",
+        "ink": "#2B1D14",
+        "accent": "#5E6B3F"
+      }
+    },
+    {
+      "slug": "decaf-sugarcane",
+      "category": "coffee",
+      "name": {
+        "en": "Huila Decaf",
+        "ar": "هويلا منزوعة الكافيين"
+      },
+      "origin": {
+        "en": "Colombia",
+        "ar": "كولومبيا"
+      },
+      "notes": {
+        "en": [
+          "Toffee",
+          "Orange",
+          "Cocoa"
+        ],
+        "ar": [
+          "توفي",
+          "برتقال",
+          "كاكاو"
+        ]
+      },
+      "process": {
+        "en": "Sugarcane EA decaf",
+        "ar": "منزوعة الكافيين بطريقة قصب السكر"
+      },
+      "altitude": "1,700 m",
+      "variety": "Caturra, Colombia",
+      "roast": "omni",
+      "producer": {
+        "en": "Smallholders in Huila, decaffeinated in Manizales",
+        "ar": "صغار المزارعين في هويلا، نُزع الكافيين في مانيزاليس"
+      },
+      "desc": {
+        "en": "Decaf that still tastes like coffee from somewhere. Good for the 9pm flat white.",
+        "ar": "قهوة منزوعة الكافيين بطعم قهوة لها أصل. مناسبة لفلات وايت الساعة التاسعة مساءً."
+      },
+      "brew": {
+        "en": "Works as espresso or filter.",
+        "ar": "مناسبة للإسبريسو والتقطير."
+      },
+      "sizes": [
+        {
+          "label": "250 g",
+          "price": 68
+        }
+      ],
+      "bag": {
+        "paper": "#CFD6D9",
+        "ink": "#2B1D14",
+        "accent": "#3E5560"
+      }
+    },
+    {
+      "slug": "chemex-six-cup",
+      "category": "equipment",
+      "image": "chemex",
+      "name": {
+        "en": "Chemex, six cup",
+        "ar": "كيمكس، ستة أكواب"
+      },
+      "desc": {
+        "en": "Glass brewer with a wooden collar and leather tie. Makes a clean, tea-like cup and looks good doing it. Bonded filters sold separately.",
+        "ar": "إبريق زجاجي بطوق خشبي ورباط جلدي. يصنع قهوة صافية تشبه الشاي ويبدو جميلًا وهو يفعل ذلك. الفلاتر تُباع منفصلة."
+      },
+      "specs": {
+        "en": [
+          "Borosilicate glass",
+          "Up to 900ml",
+          "Hand wash"
+        ],
+        "ar": [
+          "زجاج بوروسيليكات",
+          "حتى ٩٠٠ مل",
+          "غسيل يدوي"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "6 cup",
+          "price": 210
+        }
+      ]
+    },
+    {
+      "slug": "pour-over-starter",
+      "category": "equipment",
+      "image": "kettle-bar",
+      "name": {
+        "en": "Pour-over set",
+        "ar": "طقم التقطير"
+      },
+      "desc": {
+        "en": "Gooseneck kettle, ceramic dripper, glass server and 100 filters. Everything you need for the V60 we serve, apart from the grinder.",
+        "ar": "غلاية بعنق طويل، مقطّرة خزفية، إبريق زجاجي و١٠٠ فلتر. كل ما تحتاجه لتحضير الـ V60 كما نقدّمها، باستثناء المطحنة."
+      },
+      "specs": {
+        "en": [
+          "Stainless kettle, 0.9L",
+          "Ceramic size 02 dripper",
+          "600ml server"
+        ],
+        "ar": [
+          "غلاية ستانلس ٠٫٩ لتر",
+          "مقطّرة خزفية مقاس ٠٢",
+          "إبريق ٦٠٠ مل"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "Set",
+          "price": 340
+        }
+      ]
+    },
+    {
+      "slug": "glass-dripper-server",
+      "category": "equipment",
+      "image": "v60-dark",
+      "name": {
+        "en": "Dripper & server",
+        "ar": "المقطّرة والإبريق"
+      },
+      "desc": {
+        "en": "Black dripper on a heat-proof glass server. The two pieces most people actually use every morning.",
+        "ar": "مقطّرة سوداء على إبريق زجاجي مقاوم للحرارة. القطعتان اللتان يستخدمهما معظم الناس كل صباح."
+      },
+      "specs": {
+        "en": [
+          "Resin dripper",
+          "700ml server",
+          "Dishwasher safe"
+        ],
+        "ar": [
+          "مقطّرة من الراتنج",
+          "إبريق ٧٠٠ مل",
+          "آمن في غسالة الصحون"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "Set",
+          "price": 145
+        }
+      ]
+    },
+    {
+      "slug": "french-press",
+      "category": "equipment",
+      "image": "french-press",
+      "name": {
+        "en": "French press, 1 litre",
+        "ar": "فرنش برس، لتر واحد"
+      },
+      "desc": {
+        "en": "Steel frame, double mesh filter. The easiest way to brew for six people at once.",
+        "ar": "إطار من الستانلس وفلتر شبكي مزدوج. أسهل طريقة لتحضير القهوة لستة أشخاص دفعة واحدة."
+      },
+      "specs": {
+        "en": [
+          "1L glass beaker",
+          "Stainless double filter",
+          "Spare beaker available"
+        ],
+        "ar": [
+          "وعاء زجاجي لتر واحد",
+          "فلتر مزدوج من الستانلس",
+          "وعاء احتياطي متوفر"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "1 L",
+          "price": 165
+        }
+      ]
+    },
+    {
+      "slug": "stoneware-cup",
+      "category": "goods",
+      "featured": true,
+      "image": "cup-black",
+      "name": {
+        "en": "Stoneware cup & saucer",
+        "ar": "كوب وصحن من الفخار"
+      },
+      "desc": {
+        "en": "The cup we serve long blacks in. Thrown in small batches by a ceramicist in Sharjah, so no two glazes match exactly.",
+        "ar": "الكوب الذي نقدّم فيه اللونغ بلاك. يصنعه خزّاف في الشارقة بكميات صغيرة، لذلك لا يتطابق لون كوبين تمامًا."
+      },
+      "specs": {
+        "en": [
+          "200ml",
+          "Matte glaze outside",
+          "Handmade in Sharjah"
+        ],
+        "ar": [
+          "٢٠٠ مل",
+          "طلاء مطفأ من الخارج",
+          "صناعة يدوية في الشارقة"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "One",
+          "price": 95
+        },
+        {
+          "label": "Pair",
+          "price": 180
+        }
+      ]
+    },
+    {
+      "slug": "cortado-glass",
+      "category": "goods",
+      "image": "espresso-glass",
+      "name": {
+        "en": "Cortado glass, pair",
+        "ar": "زوج أكواب كورتادو"
+      },
+      "desc": {
+        "en": "Thick-based 120ml tumblers with a small steel saucer. Heat resistant.",
+        "ar": "أكواب ١٢٠ مل بقاعدة سميكة مع صحن صغير من الستانلس. مقاومة للحرارة."
+      },
+      "specs": {
+        "en": [
+          "120ml",
+          "Tempered glass",
+          "Saucer included"
+        ],
+        "ar": [
+          "١٢٠ مل",
+          "زجاج مقوّى",
+          "مع الصحن"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "Pair",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "slug": "double-wall-glass",
+      "category": "goods",
+      "image": "glass-shadow",
+      "name": {
+        "en": "Handled glass cup",
+        "ar": "كوب زجاجي بمقبض"
+      },
+      "desc": {
+        "en": "Thin glass with a loop handle. Shows the colour of a filter coffee properly.",
+        "ar": "زجاج رقيق بمقبض دائري. يُظهر لون القهوة المقطّرة كما يجب."
+      },
+      "specs": {
+        "en": [
+          "250ml",
+          "Borosilicate",
+          "Hand wash"
+        ],
+        "ar": [
+          "٢٥٠ مل",
+          "بوروسيليكات",
+          "غسيل يدوي"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "One",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "slug": "gift-card",
+      "category": "goods",
+      "image": "giftcard",
+      "name": {
+        "en": "Gift card",
+        "ar": "بطاقة هدية"
+      },
+      "desc": {
+        "en": "Spend it at the café or in the shop. We print it on cotton card and post it anywhere in the UAE, or send it by WhatsApp.",
+        "ar": "تُستخدم في المقهى أو في المتجر. نطبعها على ورق قطني ونرسلها إلى أي مكان في الإمارات، أو عبر واتساب."
+      },
+      "specs": {
+        "en": [
+          "Valid 12 months",
+          "Free UAE delivery",
+          "Personal note included"
+        ],
+        "ar": [
+          "صالحة ١٢ شهرًا",
+          "توصيل مجاني داخل الإمارات",
+          "مع رسالة شخصية"
+        ]
+      },
+      "sizes": [
+        {
+          "label": "100",
+          "price": 100
+        },
+        {
+          "label": "250",
+          "price": 250
+        },
+        {
+          "label": "500",
+          "price": 500
+        }
+      ]
+    }
+  ]
+}

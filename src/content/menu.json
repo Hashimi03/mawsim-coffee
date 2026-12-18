@@ -1,0 +1,75 @@
+{
+  "_help": "Coffee menu. Prices in AED. Add an item by copying an existing one. 'tags' can be: hot, iced, milk, new, seasonal, decaf-ok. See CONTENT.md.",
+  "notes": {
+    "en": "Oat, almond or lactose-free milk at no extra charge. Every espresso drink can be made with our decaf.",
+    "ar": "حليب الشوفان أو اللوز أو الخالي من اللاكتوز بدون رسوم إضافية. يمكن تحضير جميع مشروبات الإسبريسو بقهوتنا منزوعة الكافيين."
+  },
+  "sections": [
+    {
+      "id": "espresso",
+      "title": { "en": "Espresso", "ar": "إسبريسو" },
+      "intro": {
+        "en": "Pulled on our house blend: Brazil Sítio Canaã with a washed Guji. Ask for the single origin on the second grinder.",
+        "ar": "نحضّرها من خلطة البيت: البرازيل سيتيو كنعان مع غوجي مغسولة. اطلب القهوة أحادية المصدر من المطحنة الثانية."
+      },
+      "image": "espresso-glass",
+      "items": [
+        { "name": { "en": "Espresso", "ar": "إسبريسو" }, "desc": { "en": "Double shot, 36g in 28 seconds. Milk chocolate, red apple.", "ar": "جرعة مزدوجة، ٣٦ غرامًا في ٢٨ ثانية. شوكولاتة بالحليب وتفاح أحمر." }, "price": 16, "tags": ["hot"] },
+        { "name": { "en": "Macchiato", "ar": "ماكياتو" }, "desc": { "en": "Espresso marked with a spoon of textured milk.", "ar": "إسبريسو مع ملعقة من رغوة الحليب." }, "price": 18, "tags": ["hot", "milk"] },
+        { "name": { "en": "Cortado", "ar": "كورتادو" }, "desc": { "en": "Equal parts espresso and milk, served in a 120ml glass.", "ar": "إسبريسو وحليب بمقادير متساوية، في كوب زجاجي ١٢٠ مل." }, "price": 20, "tags": ["hot", "milk"] },
+        { "name": { "en": "Piccolo", "ar": "بيكولو" }, "desc": { "en": "A ristretto under a short pour of silky milk.", "ar": "ريستريتو تحت كمية قليلة من الحليب الناعم." }, "price": 20, "tags": ["hot", "milk"] },
+        { "name": { "en": "Flat white", "ar": "فلات وايت" }, "desc": { "en": "Double ristretto, 160ml cup, thin microfoam.", "ar": "ريستريتو مزدوج في كوب ١٦٠ مل مع رغوة رقيقة." }, "price": 23, "tags": ["hot", "milk"] },
+        { "name": { "en": "Cappuccino", "ar": "كابتشينو" }, "desc": { "en": "Deeper foam, no cocoa unless you ask.", "ar": "رغوة أكثف، بدون كاكاو إلا إذا طلبت." }, "price": 23, "tags": ["hot", "milk"] },
+        { "name": { "en": "Latte", "ar": "لاتيه" }, "desc": { "en": "Hot or over ice, 240ml.", "ar": "ساخن أو مع الثلج، ٢٤٠ مل." }, "price": 24, "tags": ["hot", "iced", "milk"] },
+        { "name": { "en": "Long black", "ar": "لونغ بلاك" }, "desc": { "en": "Double espresso over hot water. Keeps the crema.", "ar": "إسبريسو مزدوج فوق ماء ساخن، تبقى الكريما على السطح." }, "price": 19, "tags": ["hot", "iced"] }
+      ]
+    },
+    {
+      "id": "filter",
+      "title": { "en": "Filter", "ar": "القهوة المقطّرة" },
+      "intro": {
+        "en": "Brewed by hand to order. The board above the bar lists what is open today, usually four coffees.",
+        "ar": "تُحضَّر يدويًا عند الطلب. اللوحة فوق البار تعرض ما هو متاح اليوم، عادةً أربعة أنواع."
+      },
+      "image": "v60-dark",
+      "items": [
+        { "name": { "en": "Batch brew", "ar": "قهوة اليوم" }, "desc": { "en": "Today's washed coffee, brewed every 40 minutes. The quick one.", "ar": "قهوة اليوم المغسولة، تُحضَّر كل ٤٠ دقيقة. للطلب السريع." }, "price": 17, "tags": ["hot"] },
+        { "name": { "en": "V60", "ar": "V60" }, "desc": { "en": "Any coffee from the board, 15g to 250ml. About four minutes at the bar.", "ar": "أي قهوة من اللوحة، ١٥ غرامًا إلى ٢٥٠ مل. حوالي أربع دقائق على البار." }, "price": 28, "tags": ["hot"] },
+        { "name": { "en": "Chemex for two", "ar": "كيمكس لشخصين" }, "desc": { "en": "500ml, brought to the table with two cups and the coffee card.", "ar": "٥٠٠ مل، تصل إلى طاولتك مع كوبين وبطاقة القهوة." }, "price": 48, "tags": ["hot"] },
+        { "name": { "en": "Kyoto cold drip", "ar": "تقطير كيوتو البارد" }, "desc": { "en": "Dripped overnight for twelve hours. Served neat over one large cube.", "ar": "تُقطَّر طوال الليل لمدة اثنتي عشرة ساعة. تُقدَّم مع مكعب ثلج كبير." }, "price": 30, "tags": ["iced"] },
+        { "name": { "en": "Reserve: Panama Geisha", "ar": "المحمية: جيشا بنما" }, "desc": { "en": "Washed Geisha from Boquete, by the cup while the lot lasts.", "ar": "جيشا مغسولة من بوكيتي، بالكوب حتى نفاد الكمية." }, "price": 58, "tags": ["hot"] }
+      ]
+    },
+    {
+      "id": "signature",
+      "title": { "en": "Signature", "ar": "مشروبات البيت" },
+      "intro": {
+        "en": "Drinks we built around flavours from home. They stay on the menu all year.",
+        "ar": "مشروبات صنعناها حول نكهات من بيوتنا. تبقى على القائمة طوال العام."
+      },
+      "image": "iced-pour",
+      "items": [
+        { "name": { "en": "Ghaf", "ar": "غاف" }, "desc": { "en": "Espresso, date molasses, cold milk, a pinch of Ras Al Khaimah sea salt.", "ar": "إسبريسو ودبس التمر وحليب بارد ورشة من ملح رأس الخيمة البحري." }, "price": 29, "tags": ["iced", "milk"] },
+        { "name": { "en": "Saffron cortado", "ar": "كورتادو بالزعفران" }, "desc": { "en": "Cortado steamed with saffron and a little green cardamom.", "ar": "كورتادو بحليب منقوع بالزعفران وقليل من الهيل الأخضر." }, "price": 27, "tags": ["hot", "milk"] },
+        { "name": { "en": "Loomi tonic", "ar": "تونيك اللومي" }, "desc": { "en": "Cold brew over tonic with dried black lime. Sharp and dry.", "ar": "قهوة باردة مع التونيك واللومي الأسود. حادة وجافة." }, "price": 28, "tags": ["iced"] },
+        { "name": { "en": "Sidr flat white", "ar": "فلات وايت بعسل السدر" }, "desc": { "en": "Flat white sweetened with Emirati sidr honey.", "ar": "فلات وايت محلّى بعسل السدر الإماراتي." }, "price": 28, "tags": ["hot", "milk"] },
+        { "name": { "en": "Karak, our way", "ar": "كرك على طريقتنا" }, "desc": { "en": "Espresso and strong black tea, cooked with evaporated milk and spice.", "ar": "إسبريسو وشاي أسود ثقيل مطبوخان مع الحليب المبخر والبهارات." }, "price": 26, "tags": ["hot", "milk"] }
+      ]
+    },
+    {
+      "id": "seasonal",
+      "title": { "en": "This season", "ar": "هذا الموسم" },
+      "intro": {
+        "en": "Winter menu, December to February. When the fruit is gone, so is the drink.",
+        "ar": "قائمة الشتاء، من ديسمبر إلى فبراير. حين تنتهي الفاكهة، ينتهي المشروب."
+      },
+      "image": "iced-latte",
+      "items": [
+        { "name": { "en": "Pomegranate cascara", "ar": "كاسكارا بالرمان" }, "desc": { "en": "Coffee cherry tea, fresh pomegranate, soda. No caffeine to speak of.", "ar": "شاي قشر ثمرة البن مع رمان طازج وصودا. شبه خالٍ من الكافيين." }, "price": 26, "tags": ["iced", "seasonal", "new"] },
+        { "name": { "en": "Orange blossom latte", "ar": "لاتيه بماء الزهر" }, "desc": { "en": "Iced latte with orange blossom water and Hatta citrus peel.", "ar": "لاتيه مثلج بماء الزهر وقشر حمضيات حتا." }, "price": 27, "tags": ["iced", "milk", "seasonal"] },
+        { "name": { "en": "Smoked date mocha", "ar": "موكا بالتمر المدخّن" }, "desc": { "en": "Khalas dates smoked in-house, dark chocolate, espresso, steamed milk.", "ar": "تمر خلاص مدخّن في المحمصة مع شوكولاتة داكنة وإسبريسو وحليب ساخن." }, "price": 29, "tags": ["hot", "milk", "seasonal"] },
+        { "name": { "en": "Hibiscus cold brew", "ar": "قهوة باردة بالكركديه" }, "desc": { "en": "Ethiopian cold brew rested on dried hibiscus for an hour.", "ar": "قهوة إثيوبية باردة منقوعة مع الكركديه المجفف لساعة." }, "price": 28, "tags": ["iced", "seasonal"] }
+      ]
+    }
+  ]
+}

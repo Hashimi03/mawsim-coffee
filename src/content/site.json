@@ -1,0 +1,81 @@
+{
+  "_help": "Edit this file to change the café's details. See CONTENT.md. Times are 24h, Dubai time.",
+  "name": {
+    "en": "Mawsim",
+    "ar": "موسم"
+  },
+  "legalName": "Mawsim Coffee Roasters",
+  "tagline": {
+    "en": "Coffee, in season.",
+    "ar": "قهوة، في موسمها."
+  },
+  "season": {
+    "en": "Season 04 · Winter 2026",
+    "ar": "الموسم ٠٤ · شتاء ٢٠٢٦"
+  },
+  "address": {
+    "en": [
+      "Unit A41, Alserkal Avenue",
+      "Street 8, Al Quoz 1",
+      "Dubai, United Arab Emirates"
+    ],
+    "ar": [
+      "الوحدة A41، السركال أفنيو",
+      "شارع ٨، القوز ١",
+      "دبي، الإمارات العربية المتحدة"
+    ]
+  },
+  "geo": {
+    "lat": 25.1418,
+    "lng": 55.2258
+  },
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alserkal+Avenue+Al+Quoz+Dubai",
+  "mapsEmbed": "https://www.google.com/maps?q=Alserkal+Avenue,+Al+Quoz,+Dubai&z=15&output=embed",
+  "phone": "+971 4 000 0412",
+  "email": "hello@mawsim.coffee",
+  "whatsapp": "",
+  "whatsappDisplay": "",
+  "instagram": {
+    "handle": "@mawsim.coffee",
+    "url": ""
+  },
+  "formEndpoint": "",
+  "hours": [
+    {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "label": {
+        "en": "Monday – Friday",
+        "ar": "الاثنين – الجمعة"
+      },
+      "open": "07:30",
+      "close": "19:00"
+    },
+    {
+      "days": [
+        6,
+        0
+      ],
+      "label": {
+        "en": "Saturday – Sunday",
+        "ar": "السبت – الأحد"
+      },
+      "open": "08:00",
+      "close": "21:00"
+    }
+  ],
+  "notes": {
+    "en": "Roastery tours every Saturday at 10:00. Free parking at Alserkal Avenue.",
+    "ar": "جولات في المحمصة كل سبت الساعة ١٠:٠٠. مواقف مجانية في السركال أفنيو."
+  },
+  "currency": {
+    "en": "AED",
+    "ar": "د.إ"
+  },
+  "siteUrl": "https://hashimi03.github.io/mawsim-coffee/"
+}
