@@ -616,6 +616,7 @@ main:focus { outline: none; }
   .hero__media::after { background: linear-gradient(0deg, rgba(244, 239, 230, .92) 0%, rgba(244, 239, 230, .55) 45%, rgba(244, 239, 230, .1) 75%) !important; }
   .hero__copy { justify-content: flex-end; padding-bottom: 90px; }
   .hero__line:nth-child(2) { padding-inline-start: .3em; }
+  .hero__title { margin-inline-start: 0; }
   .roast__ui { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; padding-top: calc(var(--nav) + 16px); padding-bottom: 24px; }
   .roast__head { grid-column: 1; }
   .roast__stages { grid-column: 1; grid-row: 3; max-width: none; }
