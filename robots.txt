@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /mawsim-coffee/basket/
+Sitemap: https://hashimi03.github.io/mawsim-coffee/sitemap.xml

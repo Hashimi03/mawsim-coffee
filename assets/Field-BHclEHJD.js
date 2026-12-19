@@ -1,0 +1,1 @@
+import{j as l}from"./index-C1VT8I0c.js";function d({label:a,error:s,children:i,id:r,hint:e}){return l.jsxs("div",{className:`field ${s?"has-error":""}`,children:[l.jsx("label",{htmlFor:r,children:a}),i,s?l.jsx("span",{className:"field__err",role:"alert",children:s}):e?l.jsx("span",{className:"field__hint",children:e}):null]})}export{d as F};
