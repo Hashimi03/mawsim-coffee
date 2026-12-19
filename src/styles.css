@@ -688,3 +688,4 @@ main:focus { outline: none; }
 @media (hover: none) {
   .tilt__glare { display: none; }
 }
+@media (max-width: 760px){.footer__base{padding-bottom:88px}}

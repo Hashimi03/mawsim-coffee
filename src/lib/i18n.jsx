@@ -85,8 +85,7 @@ const UI = {
   viewBasket: { en: 'View basket', ar: 'عرض السلة' },
   inSeason: { en: 'In season', ar: 'في موسمها' },
   all: { en: 'All', ar: 'الكل' },
-  credits: { en: 'Photography: Unsplash contributors', ar: 'الصور: مساهمو Unsplash' },
-  concept: { en: 'Concept brand and website by TheCyberCamel', ar: 'علامة ومشروع تصميم من TheCyberCamel' }
+  concept: { en: 'Site by TheCyberCamel', ar: 'تصميم وتطوير TheCyberCamel' }
 }
 
 const Ctx = createContext(null)

@@ -51,8 +51,8 @@ export default function Footer() {
       </div>
       <div className="footer__giant" aria-hidden="true"><Mark size={0} /><span>{lang === 'ar' ? 'موسم' : 'Mawsim'}</span></div>
       <div className="footer__base wrap">
-        <span>© 2026 {site.legalName}</span>
-        <span>{ui('credits')} · <a href="https://hashimi03.github.io/thecybercamel-portfolio/">{ui('concept')}</a></span>
+        <span>© {site.legalName}</span>
+        <span><a href="https://hashimi03.github.io/thecybercamel-portfolio/" target="_blank" rel="noopener">{ui('concept')}</a></span>
       </div>
     </footer>
   )

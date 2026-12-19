@@ -8,11 +8,11 @@
     "heroTitle": {
       "en": [
         "Coffee,",
-        "in season."
+        "in season"
       ],
       "ar": [
         "قهوة،",
-        "في موسمها."
+        "في موسمها"
       ]
     },
     "heroLead": {
@@ -28,8 +28,8 @@
       "ar": "التحميصة رقم ١٬٢٨٤ · غوجي هامبيلا"
     },
     "roastTitle": {
-      "en": "Ten minutes, forty seconds.",
-      "ar": "عشر دقائق وأربعون ثانية."
+      "en": "One roast takes ten minutes and forty seconds",
+      "ar": "التحميصة الواحدة تأخذ عشر دقائق وأربعين ثانية"
     },
     "roastStages": [
       {
@@ -106,8 +106,8 @@
       "ar": "ما نؤمن به"
     },
     "philosophyTitle": {
-      "en": "Fresh is a date, not a word.",
-      "ar": "الطزاجة تاريخ، لا كلمة."
+      "en": "Every coffee has a season, and so does our menu",
+      "ar": "لكل قهوة موسم، وقائمتنا كذلك"
     },
     "philosophyBody": {
       "en": "Every coffee we buy has a season at origin and a season in the cup. The ring shows when each one arrives in Dubai. Nothing stays on the menu out of habit.",
@@ -118,8 +118,8 @@
       "ar": "المقهى"
     },
     "cafeTitle": {
-      "en": "A warehouse with good light.",
-      "ar": "مستودع بضوء جميل."
+      "en": "The café is an old warehouse with good light",
+      "ar": "المقهى مستودع قديم يدخله ضوء جميل"
     },
     "cafeBody": {
       "en": "Thirty seats, one long bar, and the roaster behind a glass wall so you can watch it work. Mornings are quiet. Saturday afternoons are not.",
@@ -134,8 +134,8 @@
       "ar": "من البار"
     },
     "visitTitle": {
-      "en": "Come by.",
-      "ar": "مرّ علينا."
+      "en": "Come by for a cup",
+      "ar": "مرّ علينا على فنجان"
     }
   },
   "story": {
@@ -232,8 +232,8 @@
     "values": [
       {
         "title": {
-          "en": "The roast date is on the bag.",
-          "ar": "تاريخ التحميص على الكيس."
+          "en": "The roast date is on the bag",
+          "ar": "تاريخ التحميص على الكيس"
         },
         "body": {
           "en": "Not a best-before two years away.",
@@ -242,8 +242,8 @@
       },
       {
         "title": {
-          "en": "We publish what we pay.",
-          "ar": "ننشر ما ندفعه."
+          "en": "We publish what we pay",
+          "ar": "ننشر ما ندفعه"
         },
         "body": {
           "en": "Per farm, per season, in the table below.",
@@ -252,8 +252,8 @@
       },
       {
         "title": {
-          "en": "No syrups from a bottle.",
-          "ar": "لا شراب منكّه من زجاجة."
+          "en": "No syrups from a bottle",
+          "ar": "لا شراب منكّه من زجاجة"
         },
         "body": {
           "en": "Date molasses, saffron and honey are made or bought by us, from people we know.",
@@ -262,8 +262,8 @@
       },
       {
         "title": {
-          "en": "Grounds go to a farm.",
-          "ar": "التفل يذهب إلى مزرعة."
+          "en": "Grounds go to a farm",
+          "ar": "التفل يذهب إلى مزرعة"
         },
         "body": {
           "en": "About 90 kilos a week, collected for compost by a farm in Al Awir.",

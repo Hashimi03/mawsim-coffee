@@ -1,7 +1,7 @@
 # Mawsim · specialty coffee roastery & café, Dubai
 
 Brand website for Mawsim, an independent specialty roastery and café at Alserkal Avenue, Dubai.
-Concept project by TheCyberCamel. English and Arabic (RTL).
+Designed and built by TheCyberCamel. English and Arabic (RTL).
 
 **Live:** https://hashimi03.github.io/mawsim-coffee/
 
